@@ -4,3 +4,8 @@ now we learn git and git bash.
 git is a version control system.
 it help as track changes in files.
 we can save different verions of our work.
+      
+     version 3
+git bash is command line tool.
+we can create files and folder using commands.
+we can add and commit our changes.
