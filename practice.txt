@@ -1,1 +1,6 @@
 this file is create for practice.
+now we learn git and git bash.
+    version 2
+git is a version control system.
+it help as track changes in files.
+we can save different verions of our work.
