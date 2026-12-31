@@ -2,3 +2,5 @@ today we are going to learn just basic things for linx and git.
 so we created first version now term for 2nd version.
 now we create 3rd version .
 today we are learn merge topic.
+
+WE ARE GOING TO LEARN MERGE TOPIC IN B1 BRANCH
