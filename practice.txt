@@ -1,3 +1,4 @@
+       version 1
 this file is create for practice.
 now we learn git and git bash.
     version 2
@@ -9,3 +10,10 @@ we can save different verions of our work.
 git bash is command line tool.
 we can create files and folder using commands.
 we can add and commit our changes.
+    
+        version 4
+git helps developers work together.
+it keeps history of project changes
+we can compare previous versions.
+git makes project management easier.
+ 
